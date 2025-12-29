@@ -1,4 +1,4 @@
-# Welcome to the Portfolio Platform Wiki
+# Welcome to the Ascend - Portfolio Management Platform Wiki
 
 **Track, Analyze, and Optimize your investments with precision.**
 
