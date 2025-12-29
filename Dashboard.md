@@ -1,5 +1,3 @@
-# Dashboard
-
 The Dashboard is the command center of the platform, providing an immediate snapshot of your financial health and performance.
 
 [Screenshot: Dashboard Full View]
