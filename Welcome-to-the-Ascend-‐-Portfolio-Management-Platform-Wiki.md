@@ -1,5 +1,3 @@
-# Welcome to the Ascend - Portfolio Management Platform Wiki
-
 **Track, Analyze, and Optimize your investments with precision.**
 
 This platform abstracts the complexity of managing multi-currency, multi-account investments into a unified, high-performance dashboard. Whether you are a passive index investor or an active trader, this tool provides the rigorous metrics you need to understand your true performance.
